@@ -4,7 +4,7 @@
 ### Organisation 
 
 ***
-- zuerst alle Deliverables in einem Issue gesammelt und to-do-Liste erstellt sowie Rollen für Aufgaben (Namen abgekürzt Anfangsbuchstabe A,Y,M) verteilt die nicht zusammen geschafft wurden (→ Link) 
+- zuerst alle Deliverables in einem Issue gesammelt und to-do-Liste erstellt sowie Rollen für Aufgaben (Namen abgekürzt Anfangsbuchstabe A,Y,M) verteilt die nicht zusammen geschafft wurden (→ https://github.com/ID-Start-Winter22/chat-team-04/issues/6 ) 
 - erste Themenpräsentation & ungefährer Ablauf Chatbotdialog zusammen in GoogleDoc gebrainstormed, Parts verteilt, einzeln erarbeitet nach gemeinsamer Beratung
 - vor allem mit Issues in GitHub gearbeitet + Kommentarfunktion, Labels erstellt für Design / Informatik Teil um strukturierter zu arbeiten
 
