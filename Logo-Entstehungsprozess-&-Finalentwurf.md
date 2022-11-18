@@ -1,2 +1,3 @@
-![IMG_0042](https://user-images.githubusercontent.com/116882949/202678983-dd1bdd9c-46e8-40c5-9d71-91cd26058192.jpg)
-![IMG_0043](https://user-images.githubusercontent.com/116882949/202678988-c7616cce-076a-442d-bb5c-84b507c5a3f9.jpg)
+![IMG_0042.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/168b1821-ba08-497b-a349-7dba473ccf35/IMG_0042.jpg)
+
+![IMG_0043.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a9e3c561-f849-4b12-a554-c0ac210e54d3/IMG_0043.jpg)
