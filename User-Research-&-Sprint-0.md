@@ -18,7 +18,7 @@
   - gemeinsam Synthese durchgeführt & konkrete Problembeschreibung erstellt (Miro)
 
 **Charakter Chatbot:**
-  - bis 18.11. geplant: jeder 5 Chatbot Icon Ideen, dann Ideen zusammengeführt und gemeinsam finale Idee designed (auf Wikiseite  [Logos](https://github.com/ID-Start-Winter22/chat-team-04/wiki/Logo-Entstehungsprozess-&-Finalentwurf) ist Prozess festgehalten)
+  - bis 18.11. geplant: jeder 5 Chatbot Icon Ideen, dann Ideen zusammengeführt und gemeinsam finale Idee designed (auf Wikiseite  [Logo Entstehungsprozess & Finalentwurf](https://github.com/ID-Start-Winter22/chat-team-04/wiki/Logo-Entstehungsprozess-&-Finalentwurf) ist Prozess festgehalten)
   - Chatbot Charakter gemeinsam in Miro erarbeitet nach Besprechung über Pain Points User & Bedürfnisse -> möglichst passenden Charakter erstellt, auf Wikiseite ist Prozess festgehalten (-> Link)
   - Namensidee: erste Idee am 04.11., dann nochmal bis 18.11. jeder 3 Ideen entwickelt, gemeinsam auf finalen Namen geeinigt nach Besprechung, auf Wikiseite ist Prozess festgehalten (-> Link)
 
