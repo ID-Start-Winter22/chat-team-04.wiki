@@ -1,10 +1,10 @@
-## Zielgruppe:
+## Zielgruppe
 
 - Kreative Menschen im privaten/professionellen Bereich
 - Alter: Jugendlich
 - Geschlecht: weiblich
 
-## Charakter:
+## Charakter
 
 Stärken: kreativ, straight-to-the-point, Empathie
 Schwächen: weird/verrückt
