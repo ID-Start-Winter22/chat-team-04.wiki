@@ -1,11 +1,13 @@
 ## Zielgruppe
 
 - Kreative Menschen im privaten/professionellen Bereich
-- Alter: Jugendlich
-- Geschlecht: weiblich
-
+- Alter: Egal
+- Geschlecht: Egal
 ## Charakter
 
+- Kreative Menschen im privaten/professionellen Bereich <br>
+- Alter: Jugendlich <br>
+- Geschlecht: weiblich <br>
 - Stärken: kreativ, straight-to-the-point, Empathie <br>
 - Schwächen: weird/verrückt <br>
 - Interessen: Kunst <br>
