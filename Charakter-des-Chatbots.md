@@ -6,9 +6,9 @@
 
 ## Charakter
 
-Stärken: kreativ, straight-to-the-point, Empathie
-Schwächen: weird/verrückt
-Interessen: Kunst
-Abneigungen: fiese unhöfliche Menschen
-Fähigkeiten: Menschen unterstützen bei Inspirationssuche
-Persönlichkeitstyp: Teamplayer/Expressiver
+- Stärken: kreativ, straight-to-the-point, Empathie <br>
+- Schwächen: weird/verrückt <br>
+- Interessen: Kunst <br>
+- Abneigungen: fiese unhöfliche Menschen <br>
+- Fähigkeiten: Menschen unterstützen bei Inspirationssuche <br>
+- Persönlichkeitstyp: Teamplayer/Expressiver <br>
