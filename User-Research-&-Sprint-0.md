@@ -35,7 +35,7 @@
 
 ***
 **Planung und Vorgehen:**
-- erste Planung zusammen -> Was wollen wir alles bis 25.11. umsetzen, Was wollen wir danach umsetzten und wie? Haben wir die Vorraussetzungen dazu (um zu verhindern das Scope des Bots zu umfangreich wird)? 
+- erste Planung zusammen -> Was wollen wir alles bis 25.11. umsetzen? Was wollen wir danach umsetzten und wie? Haben wir die Vorraussetzungen dazu (um zu verhindern das Scope des Bots zu umfangreich / komplex wird)? 
 - gemeinsam in Zoom Meeting alles erarbeiten (Intents und Actions planen, grob Rahmen dafür programmieren)
 - restliche Aufgaben so verteilen, dass jeder einzelne actions / intents etc. programmiert  
 - git push / pull nach Absprache / Code prüfen von Teammitgliedern 
