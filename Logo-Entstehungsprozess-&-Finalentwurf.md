@@ -6,7 +6,10 @@ Michelle                   |  Aurelia
 ![Logos](https://user-images.githubusercontent.com/116882949/202687235-878b5be1-275e-487c-818c-df0ecc6e8e0b.jpg) | ![12E61811-778D-4B2B-9391-44B06EA6F0BF](https://user-images.githubusercontent.com/116882894/202681212-19d94372-25f0-43d8-a83e-9c42d221c272.jpeg)
 Yannick            
 ![IconsProjektStartConcept](https://user-images.githubusercontent.com/116870336/202915072-1920c9d6-c919-4cae-98c5-af273710ba22.png)
-        |  /
+        
 
 # erster finaler Entwurf nach Diskussion 
+
+![IconsProjektStartFinalConcept](https://user-images.githubusercontent.com/116870336/202915211-ce927b26-707d-49a0-a771-7f31d6a490d8.png)
+
 
