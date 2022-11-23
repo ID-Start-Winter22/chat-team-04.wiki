@@ -5,7 +5,6 @@
 - Geschlecht: Egal
 ## Charakter
 
-- Kreative Menschen im privaten/professionellen Bereich <br>
 - Alter: Jugendlich <br>
 - Geschlecht: weiblich <br>
 - Stärken: kreativ, straight-to-the-point, Empathie <br>
