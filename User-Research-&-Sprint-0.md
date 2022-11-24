@@ -1,11 +1,11 @@
 **Vorgehen zu Deliverables:**
 -----------
 
-→ [Link zur Präsentation Designteil](https://docs.google.com/presentation/d/1YLPUi2Pm3xUMJ8kBpT07Bv5iY0bQE63MzGgo1W7K7xA/edit?usp=sharing)
+➜ [Link zur Präsentation Designteil](https://docs.google.com/presentation/d/1YLPUi2Pm3xUMJ8kBpT07Bv5iY0bQE63MzGgo1W7K7xA/edit?usp=sharing)
 ### Organisation 
 
 ***
-- zuerst alle Deliverables in einem Issue sammeln und to-do-Liste erstellen sowie Rollen für Aufgaben (Namen abgekürzt Anfangsbuchstabe A,Y,M) verteilen, die nicht zusammen geschafft werden (→ [To Do Übersicht](https://github.com/ID-Start-Winter22/chat-team-04/issues/6)  ) 
+- zuerst alle Deliverables in einem Issue sammeln und to-do-Liste erstellen sowie Rollen für Aufgaben (Namen abgekürzt Anfangsbuchstabe A,Y,M) verteilen, die nicht zusammen geschafft werden (➜[To Do Übersicht](https://github.com/ID-Start-Winter22/chat-team-04/issues/6)  ) 
 - erste Themenpräsentation & ungefährer Ablauf Chatbotdialog zusammen in GoogleDoc brainstormen , Parts verteilen , einzeln erarbeiten nach gemeinsamer Beratung
 - vor allem mit Issues in GitHub arbeiten + Kommentarfunktion, Labels erstellen für Design / Informatik Teil um strukturierter vorzugehen 
 
@@ -19,12 +19,12 @@
   - gemeinsam Synthese durchführen & konkrete Problembeschreibung erstellen (Miro)
 
 **Charakter Chatbot:**
-  - bis 18.11. geplant: jeder 5 Chatbot Icon Ideen, dann Ideen zusammenführen und gemeinsam finale Idee designen (auf Wikiseite  [Logo Entstehungsprozess & Finalentwurf](https://github.com/ID-Start-Winter22/chat-team-04/wiki/Logo-Entstehungsprozess-&-Finalentwurf) ist Prozess festgehalten)
+  - bis 18.11. geplant: jeder 5 Chatbot Icon Ideen, dann Ideen zusammenführen und gemeinsam finale Idee designen (⍈ auf Wikiseite  [Logo Entstehungsprozess & Finalentwurf](https://github.com/ID-Start-Winter22/chat-team-04/wiki/Logo-Entstehungsprozess-&-Finalentwurf) ist Prozess festgehalten)
   - Chatbot Charakter gemeinsam in Miro erarbeiten nach Besprechung über Pain Points User & Bedürfnisse -> möglichst passenden Charakter erstellen , auf Wikiseite [Charakter des Chatbots](https://github.com/ID-Start-Winter22/chat-team-04/wiki/Charakter-des-Chatbots) ist Prozess festgehalten)
-  - Namensidee: erste Idee am 04.11., bis 18.11. geplant: nochmal jeder 3 Ideen entwickeln , gemeinsam auf finalen Namen einigen nach Besprechung, auf Wikiseite ist Prozess festgehalten (-> Link)
+  - Namensidee: erste Idee am 04.11., bis 18.11. geplant: nochmal jeder 3 Ideen entwickeln , gemeinsam auf finalen Namen einigen nach Besprechung, auf Wikiseite ist Prozess festgehalten (➜ Link)
 
 **Verhalten des Chatbots:**
-  - Storyideen gemeinsam erstellen nachdem wir mögliche Gedanken / Bedürfnisse von Usern bertrachtet haben, einzeln umsetzten von M.(→[Issue](https://github.com/ID-Start-Winter22/chat-team-04/issues/13))
+  - Storyideen gemeinsam erstellen nachdem wir mögliche Gedanken / Bedürfnisse von Usern bertrachtet haben, einzeln umsetzten von M.(➜[Issue](https://github.com/ID-Start-Winter22/chat-team-04/issues/13))
 
 **Präsentation Sprint Review:**
   - gemeinsam in Zoom erarbeiten, Ablauf: 
