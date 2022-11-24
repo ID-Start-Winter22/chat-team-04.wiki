@@ -1,4 +1,4 @@
-➜ [Link zur Präsentation Designteil](https://docs.google.com/presentation/d/1YLPUi2Pm3xUMJ8kBpT07Bv5iY0bQE63MzGgo1W7K7xA/edit?usp=sharing)
+➜ [Link zur Präsentation Designteil Sprint 0](https://docs.google.com/presentation/d/1YLPUi2Pm3xUMJ8kBpT07Bv5iY0bQE63MzGgo1W7K7xA/edit?usp=sharing)
 
 
 # Vorgehen zu Deliverables:
