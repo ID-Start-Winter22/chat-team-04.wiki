@@ -40,8 +40,6 @@ Yannick
 
 # Namensideen 
 
-Namensideen
-
 erste Ideen: 
 - BlankPage (Botname: Paige)
 - BlankCanvas (Carl)
