@@ -24,7 +24,7 @@
   - Namensidee: erste Idee am 04.11., bis 18.11. geplant: nochmal jeder 3 Ideen entwickeln , gemeinsam auf finalen Namen einigen nach Besprechung, auf Wikiseite ist Prozess festgehalten (➜ Link)
 
 **Verhalten des Chatbots:**
-  - Storyideen gemeinsam erstellen nachdem wir mögliche Gedanken / Bedürfnisse von Usern bertrachtet haben, einzeln umsetzten von M.(➜[Issue](https://github.com/ID-Start-Winter22/chat-team-04/issues/13))
+  - Storyideen gemeinsam erstellen nachdem wir mögliche Gedanken / Bedürfnisse von Usern bertrachtet haben, einzeln umsetzten von M.(➜ [Issue](https://github.com/ID-Start-Winter22/chat-team-04/issues/13), [GitHub Seite](https://github.com/ID-Start-Winter22/chat-team-04/wiki/Chatbot-Designteil-Entwicklung#storyboard))
 
 **Präsentation Sprint Review:**
   - gemeinsam in Zoom erarbeiten, Ablauf: 
