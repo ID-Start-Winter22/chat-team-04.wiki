@@ -13,3 +13,9 @@ Yannick
 ![IconsProjektStartFinalConcept](https://user-images.githubusercontent.com/116870336/202915211-ce927b26-707d-49a0-a771-7f31d6a490d8.png)
 
 
+# Storyboard 
+
+![Storyboard](https://user-images.githubusercontent.com/116882949/203432281-9e4a082e-a4ce-4eaa-ba1a-71c5940dcf43.png)
+
+[Storyboard.pdf](https://github.com/ID-Start-Winter22/chat-team-04/files/10071458/Storyboard.pdf)
+
