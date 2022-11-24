@@ -47,9 +47,10 @@ erste Ideen:
 - BlankCanvas (Carl)
 - EmptyPaper (EmpT/EmT)
 - HeadEmpty (EmpT/EmT)
-- Inspi / Insbob / Insbot
+- Inspi 
+- Insbob 
+- Insbot
 - CarlaTheCreative / KarlaKreativa
 - CreativeCarmenBert 
-- 
 
 
