@@ -1,1 +1,7 @@
-Welcome to the chat-team-04 wiki!
+Herzlich wilkommen zu unserem Wiki! 
+
+# Blank Page Beschreibung
+
+**Blank Page** ist ein Chatbot, welcher sich mit dem Thema **Ideen- und Inspirationsfindung** beschäftigt. Seiner Zielgruppe, nämlich den kreativen Menschen, wie zum Beispiel Hobby- Maler, Designer, Schriftsteller, Social Media User, Fotografen und vielen mehr, möchte er helfen aus einer Ideenblockade herauszukommen. Jeder Maler kennt es: "Was soll ich malen? Ich habe keine Inspiration. Mir fehlen die Ideen.". Auch genannt "Angst vor weißer Leinwand". Damit es erst gar nicht dazu kommt oder aber damit man aus diesem "Loch" schnellstes herauskommt, wird es unseren Chatbot **Paige** geben. Sie berät die Nutzer:innen, fragt nach deren Persönlichkeitsmerkmalen (z.B. mithilfe der Website "https://www.16personalities.com/de"), fragt nach zufällig gewählten Fragen und generiert anhand dieses Wissens dem User eine verrückte, oder auch bodenständige Idee in schriftlicher Form. Die User dürfen dann entscheiden, ob ihnen die Idee/Anregung genügt oder nicht. Wenn dies nicht der Fall ist bietet Paige an, eine tiefergehende Idee zu beschreiben oder aber dem User ein kleines Moodboard inklusive Farbpalette anzubieten.
+
+Der Bot dient nicht dem bloßen Kopieren von Ideen, er generiert dem User auch keine Gemälde die sie kopieren sollen. Er ist eine Anregung, Inspiration und ein Ideengenerator damit der Künstler sich seinem Hobby wieder widmen kann.
