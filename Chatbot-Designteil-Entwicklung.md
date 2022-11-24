@@ -38,3 +38,15 @@ Yannick
 - Fähigkeiten: Menschen unterstützen bei Inspirationssuche <br>
 - Persönlichkeitstyp: Teamplayer/Expressiver <br>
 
+# Namensideen 
+
+Namensideen
+
+erste Ideen: 
+- BlankPage (Botname: Paige)
+- BlankCanvas (Carl)
+- EmptyPaper (EmpT/EmT)
+- HeadEmpty (EmpT/EmT)
+- Inspi / Insbob / Insbot
+- CarlaTheCreative / KarlaKreativa
+
