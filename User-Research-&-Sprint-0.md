@@ -1,6 +1,7 @@
 **Vorgehen zu Deliverables:**
 -----------
 
+→ [Link zur Präsentation Designteil](https://docs.google.com/presentation/d/1YLPUi2Pm3xUMJ8kBpT07Bv5iY0bQE63MzGgo1W7K7xA/edit?usp=sharing)
 ### Organisation 
 
 ***
