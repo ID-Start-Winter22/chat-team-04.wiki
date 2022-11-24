@@ -1,5 +1,6 @@
 
-# erster Entwurf 
+# Logo & Entstehungsprozess 
+## erster Entwurf 
 
 Michelle                   |  Aurelia
 :-------------------------:|:-------------------------:
@@ -8,7 +9,7 @@ Yannick
 ![IconsProjektStartConcept](https://user-images.githubusercontent.com/116870336/202915072-1920c9d6-c919-4cae-98c5-af273710ba22.png)
         
 
-# erster finaler Entwurf nach Diskussion 
+## erster finaler Entwurf nach Diskussion 
 
 ![IconsProjektStartFinalConcept](https://user-images.githubusercontent.com/116870336/202915211-ce927b26-707d-49a0-a771-7f31d6a490d8.png)
 
