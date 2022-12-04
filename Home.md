@@ -1,9 +1,10 @@
 Herzlich wilkommen zu unserem Wiki! 
 ➜ [Link zur Präsentation Designteil Sprint 0](https://docs.google.com/presentation/d/1YLPUi2Pm3xUMJ8kBpT07Bv5iY0bQE63MzGgo1W7K7xA/edit?usp=sharing)
 
-Das sind wir:<br>
-<img width="50%" src="https://user-images.githubusercontent.com/116882949/205493145-b3959a35-cea0-4915-9baf-de6bd71ea25e.png">
-
+**Das ist Team 04** <br> <br>
+<p align="center">
+  <img width="50%" src="https://user-images.githubusercontent.com/116882949/205493145-b3959a35-cea0-4915-9baf-de6bd71ea25e.png">
+</p>
 
 Unsere Idee: **Blank Page** <br>
 
