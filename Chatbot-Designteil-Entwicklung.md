@@ -4,15 +4,18 @@
 
 Michelle                   |  Aurelia
 :-------------------------:|:-------------------------:
-![Logos](https://user-images.githubusercontent.com/116882949/202687235-878b5be1-275e-487c-818c-df0ecc6e8e0b.jpg) | ![12E61811-778D-4B2B-9391-44B06EA6F0BF](https://user-images.githubusercontent.com/116882894/202681212-19d94372-25f0-43d8-a83e-9c42d221c272.jpeg)
-Yannick            
-![IconsProjektStartConcept](https://user-images.githubusercontent.com/116870336/202915072-1920c9d6-c919-4cae-98c5-af273710ba22.png)
+<img width="50%" src="https://user-images.githubusercontent.com/116882949/202687235-878b5be1-275e-487c-818c-df0ecc6e8e0b.jpg"> | <img width="50%" src="https://user-images.githubusercontent.com/116882894/202681212-19d94372-25f0-43d8-a83e-9c42d221c272.jpeg">
+Yannick 
+<p align="center">           
+ <img width="50%" src="https://user-images.githubusercontent.com/116870336/202915072-1920c9d6-c919-4cae-98c5-af273710ba22.png">
+</p>
         
 
-## erster finaler Entwurf nach Diskussion 
+## Erster finaler Entwurf nach Diskussion 
 
-![IconsProjektStartFinalConcept](https://user-images.githubusercontent.com/116870336/202915211-ce927b26-707d-49a0-a771-7f31d6a490d8.png)
-
+<p align="center">
+<img width="20%" src="https://user-images.githubusercontent.com/116870336/202915211-ce927b26-707d-49a0-a771-7f31d6a490d8.png">
+</p>
 
 # Storyboard 
 
@@ -27,6 +30,7 @@ Yannick
 - Kreative Menschen im privaten/professionellen Bereich
 - Alter: Egal
 - Geschlecht: Egal
+
 ## Charakter
 
 - Alter: Jugendlich <br>
@@ -40,8 +44,7 @@ Yannick
 
 # Namensideen 
 
-erste Ideen: 
-- BlankPage (Botname: Paige)
+- **BlankPage (Botname: Paige)**
 - BlankCanvas (Carl)
 - EmptyPaper (EmpT/EmT)
 - HeadEmpty (EmpT/EmT)
