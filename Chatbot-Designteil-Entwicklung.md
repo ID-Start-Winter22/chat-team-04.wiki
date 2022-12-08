@@ -1,17 +1,25 @@
 
 # Logo & Entstehungsprozess 
-## erster Entwurf 
+### Erste Entwürfe
 
-Michelle                   |  Aurelia
-:-------------------------:|:-------------------------:
-<img width="50%" src="https://user-images.githubusercontent.com/116882949/202687235-878b5be1-275e-487c-818c-df0ecc6e8e0b.jpg"> | <img width="50%" src="https://user-images.githubusercontent.com/116882894/202681212-19d94372-25f0-43d8-a83e-9c42d221c272.jpeg">
-Yannick 
-<p align="center">           
- <img width="50%" src="https://user-images.githubusercontent.com/116870336/202915072-1920c9d6-c919-4cae-98c5-af273710ba22.png">
+<h2 align="center">  Michelle </h2>
+
+<p align="center">  
+<img width="20%" src="https://user-images.githubusercontent.com/116882949/202687235-878b5be1-275e-487c-818c-df0ecc6e8e0b.jpg"> 
+<img width="50%" src="https://user-images.githubusercontent.com/116882949/206567867-b9a1df1e-908f-48f5-a2ac-b82c7dd3bf87.png"> 
 </p>
-        
 
-## Erster finaler Entwurf nach Diskussion 
+<h2 align="center">  Aurelia </h2>
+<p align="center"> 
+<img width="30%" src="https://user-images.githubusercontent.com/116882894/202681212-19d94372-25f0-43d8-a83e-9c42d221c272.jpeg">
+</p>
+
+<h2 align="center">  Yannick </h2>
+<p align="center">
+<img width="40%" src="https://user-images.githubusercontent.com/116870336/202915072-1920c9d6-c919-4cae-98c5-af273710ba22.png">
+</p>
+
+### Erster finaler Entwurf nach Diskussion 
 
 <p align="center">
 <img width="20%" src="https://user-images.githubusercontent.com/116870336/202915211-ce927b26-707d-49a0-a771-7f31d6a490d8.png">
