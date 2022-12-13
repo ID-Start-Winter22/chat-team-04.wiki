@@ -14,9 +14,13 @@
 <img width="30%" src="https://user-images.githubusercontent.com/116882894/202681212-19d94372-25f0-43d8-a83e-9c42d221c272.jpeg">
 </p>
 
+
+
 <h2 align="center">  Yannick </h2>
 <p align="center">
 <img width="40%" src="https://user-images.githubusercontent.com/116870336/202915072-1920c9d6-c919-4cae-98c5-af273710ba22.png">
+<img width="40%" src="https://user-images.githubusercontent.com/116870336/207391037-6260e81a-aff1-4923-ac47-18ff75baf512.png">
+
 </p>
 
 ### Erster finaler Entwurf nach Diskussion 
