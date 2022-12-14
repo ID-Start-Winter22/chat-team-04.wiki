@@ -55,3 +55,16 @@
 - mit if / else schleife für alle möglichen slots = custom responses
 - in story nach intent my_personality_type_is → nach action_store_type auch **action_your_type_is** 
 
+## Issue #14 
+
+## Issue #15
+- dispatcher der frage nach kunststilen stellt in action_store_style 
+- cust. action für kunst stile (action_store_style) & random generator für buttons mit 3 stilen die sich bei jeder abfrage ändern
+- Implementierung mit Liste aller Kunststile und random-Modul dass 3 samples aus Liste nimmt & diese in Variablen schreibt 
+- Variablen werden als title und payload von Buttons gesetzt 
+- für intent der Buttons: in nlu.yaml einen einzigen Intent "Style_one" mit allen Stilen der Liste angegeben 
+- außerdem wird in diesen intents auch wieder der slot für art_style belegt 
+- in action_store_style ist dann der gewählte Kunststil gespeichert 
+
+
+
