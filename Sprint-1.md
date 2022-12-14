@@ -8,7 +8,8 @@
 # Dokumentation der Issues 
 
 ## Issue #1
-"Hier Erklärung hinschreiben"
+- alle MVG Dateien entfernt
+- SH Dateien hinzugefügt
 
 ## Issue #2
 - Intents Positive und Negative hinzugefügt mit Inhalten, wie Ja, Ja bitte, Na Logo, Nein, Nö, Nein danke,...
@@ -36,8 +37,11 @@
     - in stories nach intent my_personality_is kommt nun action_store_personality
 
 ## Issue #6
-
+- Hintergundbild für die Seite implementiert (Nur testbild, kein finales design)
+- Bild ist noch nicht im Vollbild
 ## Issue #7
+- Neuen Storypath hinzugefügt, wenn Nutzer den NoIDontKnow button drücken
+-Neuen Dialog in Domain.yaml hinzugefügt
 
 ## Issue #8
 - Unsere Website mit HTML und einer neuen CSS Datei bearbeitet
@@ -59,6 +63,7 @@
 - so entstehen nur 16 Persönlichkeitstypen und nicht 47
 
 ## Issue #12
+- der Syntax von my_personality_is wurde korrigiert
 
 ## Issue #13
 - action_yourTypeIs angepasst 
@@ -67,6 +72,8 @@
 - in story nach intent my_personality_type_is → nach action_store_type auch **action_your_type_is** 
 
 ## Issue #14 
+- custom action für erste Frage nach Farbe angelegt
+- cust action um den Farb-slot zu speichern angelegt
 
 ## Issue #15
 - dispatcher der frage nach kunststilen stellt in action_store_style 
