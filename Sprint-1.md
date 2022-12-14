@@ -22,7 +22,7 @@
 
 ## Issue #4
 
-## Issue # 5
+## Issue #5
 - Story bis Abfrage ob man 16personalities test kennt implemetiert 
 - Abfrage ob man 16 pers kennt mit buttons implementiert & Slot für personality zum speichern geschrieben (action_store_personality)
   - neue intents, stories & custom action
@@ -30,4 +30,13 @@
     - slot personality_type: in domain.yaml neue entitity und slot
     - intent my_personality_type_is: in nlu.yaml intent mit examples für verschiedene Persönlichkeitstypen
     - in stories nach intent my_personality_is kommt nun action_store_personality
-   
+
+## Issue #6
+
+## Issue #7
+
+## Issue #8
+
+## Issue #9 
+- Storypath kein_test machen wenn man 16pers test nicht machen will (nachdem man Button no_iDontKnow geglickt hat wenn man 16pers nicht kennt)
+- wenn intent kein_test dann in domain.yaml response utter_ eingefügt, die User sagt dass Test übersprungen wird und direkt mit Fragen begonnen wird 
