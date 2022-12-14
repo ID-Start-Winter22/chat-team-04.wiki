@@ -24,6 +24,7 @@
 - hat für weitere story nicht funktioniert mit positive negativ deshalb buttons = intents positive/negativ rausgenommen aus Story 
 
 ## Issue #4
+- alle Möglichen Persönlichkeitstypen hinzugefügt die es auf der Website 16personalities gibt
 
 ## Issue #5
 - Story bis Abfrage ob man 16personalities test kennt implemetiert 
@@ -39,6 +40,11 @@
 ## Issue #7
 
 ## Issue #8
+- Unsere Website mit HTML und einer neuen CSS Datei bearbeitet
+- Header mit Schriftlogo hinzugefügt
+- "Lass uns Chatten" svg hinzugefügt, damit User weiß, dass man dort chatten kann
+- Einleitungstext implementiert
+- Hintergrundfarbe geändert
 
 ## Issue #9 
 - Storypath kein_test machen wenn man 16pers test nicht machen will (nachdem man Button no_iDontKnow geglickt hat wenn man 16pers nicht kennt)
@@ -49,6 +55,8 @@
 - personality_type wird user zurückgegeben als test, implemntiert mit dispatcher in custom action als utter_message und {}.format(personalty_type) sodass es für jeden User personalisiert ist 
  
 ## Issue #11
+- durch die langen strings wie z.B: "INTJ-T" und da dadurch viel viel mehr Individualisierungsarbeit gemacht werden müsste, haben wir uns entschieden die Strings nur auf die zentralen Buchstaben zu kürzen "Index[0:3]" 
+- so entstehen nur 16 Persönlichkeitstypen und nicht 47
 
 ## Issue #12
 
