@@ -40,3 +40,9 @@
 ## Issue #9 
 - Storypath kein_test machen wenn man 16pers test nicht machen will (nachdem man Button no_iDontKnow geglickt hat wenn man 16pers nicht kennt)
 - wenn intent kein_test dann in domain.yaml response utter_ eingefügt, die User sagt dass Test übersprungen wird und direkt mit Fragen begonnen wird 
+
+## Issue #10 
+- action_store_personality & **action_your_type_is** mit dispatcher custom message für slot personality_type für jeden möglichen slot 
+- mit if / else schleife für alle möglichen slots = custom responses
+- in story nach intent my_personality_type_is → nach action_store_type auch **action_your_type_is** 
+
