@@ -11,6 +11,9 @@
 "Hier Erklärung hinschreiben"
 
 ## Issue #2
+- Intents Positive und Negative hinzugefügt mit Inhalten, wie Ja, Ja bitte, Na Logo, Nein, Nö, Nein danke,...
+- In 2 Stories gepackt und gemerkt, dass der Bot damit nicht klarkommt und oft in die falsche Story gerät
+- deswegen mit Buttons gelöst -> siehe Issue #3
 
 ## Issue #3 
 - utter_erklärung start Buttons hinzufügen
