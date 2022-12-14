@@ -3,5 +3,5 @@
 - Prompts implementieren mit mehreren Listen für mögliche slots -> 
 - Buttons bei store_form_choice mit Bildern umsetzen 
 - HTML / Website Hintergund gestalten 
-- Verbessern Dialoge Verstänlichkeit/ mehr Fehlervermeidung 
+- Verbessern Dialoge Verständlichkeit/ mehr Fehlervermeidung 
 - Verhalten bei Fehlern User: NLU Fallback implementieren (siehe rasa docs)
