@@ -42,6 +42,15 @@
 - wenn intent kein_test dann in domain.yaml response utter_ eingefügt, die User sagt dass Test übersprungen wird und direkt mit Fragen begonnen wird 
 
 ## Issue #10 
+- action_store_personality implementiert sodass slot personality gespeichert wird (mit examples in nlu für alle typen und slot als speicherstelle)
+- personality_type wird user zurückgegeben als test, implemntiert mit dispatcher in custom action als utter_message und {}.format(personalty_type) sodass es für jeden User personalisiert ist 
+ 
+## Issue #11
+
+## Issue #12
+
+## Issue #13
+- action_yourTypeIs angepasst 
 - action_store_personality & **action_your_type_is** mit dispatcher custom message für slot personality_type für jeden möglichen slot 
 - mit if / else schleife für alle möglichen slots = custom responses
 - in story nach intent my_personality_type_is → nach action_store_type auch **action_your_type_is** 
