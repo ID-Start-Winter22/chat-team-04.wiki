@@ -15,7 +15,9 @@
 
 <h2 align="center">  Aurelia </h2>
 <p align="center"> 
-<img width="30%" src="https://user-images.githubusercontent.com/116882894/202681212-19d94372-25f0-43d8-a83e-9c42d221c272.jpeg">
+<img width="30%" src="https://user-images.githubusercontent.com/116882894/202681212-19d94372-25f0-43d8-a83e-9c42d221c272.jpeg"> <br>
+<img width="50%" src="https://user-images.githubusercontent.com/116882894/207969206-fcc1e0a6-fbe8-4539-ae91-95b8795053bb.JPG">
+
 </p>
 
 
