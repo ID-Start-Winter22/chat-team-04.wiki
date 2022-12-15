@@ -25,7 +25,7 @@
 - hat für weitere story nicht funktioniert mit positive negativ deshalb buttons = intents positive/negativ rausgenommen aus Story 
 
 ## Issue #4
-- alle Möglichen Persönlichkeitstypen hinzugefügt die es auf der Website 16personalities gibt
+- alle Möglichen Persönlichkeitstypen in intens my_personality_type_is hinzugefügt die es auf der Website 16personalities gibt
 
 ## Issue #5
 - Story bis Abfrage ob man 16personalities test kennt implemetiert 
