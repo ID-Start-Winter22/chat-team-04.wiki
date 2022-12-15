@@ -2,7 +2,7 @@ Herzlich wilkommen in unserem Wiki! <br>
 
 ➜ [Link zur Präsentation Designteil Sprint 0](https://docs.google.com/presentation/d/1YLPUi2Pm3xUMJ8kBpT07Bv5iY0bQE63MzGgo1W7K7xA/edit?usp=sharing)<br>
 
-➜ [Link zur PDF Design Sprint 1]()<br>
+➜ [Link zur PDF Design Sprint 1](https://github.com/ID-Start-Winter22/chat-team-04/files/10241322/PDF.Design.team-04.Sprint.1.pdf)<br>
 
 **Das ist Team 04** <br> <br>
 <p align="center">
