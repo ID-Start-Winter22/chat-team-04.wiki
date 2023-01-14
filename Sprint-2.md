@@ -12,16 +12,23 @@
 
 ## Issue # 37 S
 
-## Issue # 39 A
-
+## Issue # 39 
+- in Rasa Forum nachgelesen, keine Implementationsmöglichekeit mit kombinierten Buttons und Bildern gefunden die bei Rasa Web funktionieren
+- Alternative gefunden: Emojis statt Bildern = in Buttons bei responses eingsetzt
+- bisherige Struktur sonst einfach beibehalten (keine custom action gemacht)
 ## Issue # 40 A
-
+- in Rasa Forum nachgelesen, keine Implementationsmöglichekeit mit kombinierten Buttons und Bildern gefunden die bei Rasa Web funktionieren
+- Einigung auf keine Bilderm, dafür unpopuläre Stile entfernt, sodass Bilder überflüssig geworden sind 
 ## Issue # 41 Y
 
 ## Issue # 42 A
-
+- (eigentlich geplant, aber Zeitmangel: niedrige Priorität)
+- geplant mit Liste aus mehreren möglichen Wörtern
+- "random" Bibliothek in Python-Code der custom action nutzen, mit Indizes: listenName[random.randint]
+- => so random Wort einfügen in dispatched message
 ## Issue # 43 A 
-
+- (Dialogverbesserung)
+- mit if-Schleifen und gespeicherten entity-slots: bei versch. slots jeweils personalisierte Antwort
 ## Issue # 44 Y
 
 ## Issue # 45 Y
