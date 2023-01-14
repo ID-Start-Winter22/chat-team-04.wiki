@@ -12,7 +12,7 @@
 
 ## Issue # 37 S
 
-## Issue # 39 
+## Issue # 39 A
 - in Rasa Forum nachgelesen, keine Implementationsmöglichekeit mit kombinierten Buttons und Bildern gefunden die bei Rasa Web funktionieren
 - Alternative gefunden: Emojis statt Bildern = in Buttons bei responses eingsetzt
 - bisherige Struktur sonst einfach beibehalten (keine custom action gemacht)
