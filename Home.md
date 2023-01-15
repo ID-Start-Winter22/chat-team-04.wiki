@@ -6,8 +6,10 @@ Herzlich wilkommen in unserem Wiki! <br>
 
 **Das ist Team 04** <br> <br>
 <p align="center">
-  <img width="50%" src="https://user-images.githubusercontent.com/116882949/205493145-b3959a35-cea0-4915-9baf-de6bd71ea25e.png">
+  <img width="50%" src="https://user-images.githubusercontent.com/116882949/212551916-dd9fc415-5e13-4955-b988-8c0863000070.png">
 </p>
+
+
 
 Unsere Idee: **Blank Page** <br>
 
