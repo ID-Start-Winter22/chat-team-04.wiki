@@ -9,8 +9,13 @@
 # Dokumentation der Issues 
 
 ## Issue # 16 S
+- favicon in chatbot ordner reingetan, funktioniert auch bei jedem
+- HTML wurde ab und an angepasst, letztendlich sich für ein ganz schlichtes Design entschieden, da Fokus auf der Implementierung des Bots liegt
 
 ## Issue # 37 S
+- HTML wurde ab und an angepasst, letztendlich sich für ein ganz schlichtes Design entschieden, da Fokus auf der Implementierung des Bots liegt
+- Farblich angepasst an Bot (pink, petrol)
+- Beschreibung des Bots direkt am Anfang
 
 ## Issue # 39 A
 - in Rasa Forum nachgelesen, keine Implementationsmöglichekeit mit kombinierten Buttons und Bildern gefunden die bei Rasa Web funktionieren
@@ -34,11 +39,18 @@
 ## Issue # 45 Y
 
 ## Issue # 46 S
+- Die Dialoge wurden noch mehr an die Persönlichkeit von Paige angepasst
+- Man merkt ganz klar ihre verrückte, kreative und freundlich/lustige Art
+- Emojis untermalen das ganze nochmal stärker
+- IMGs und GIFs wurden auch zu einigen Dialogen hinzugefügt, da auch das nochmal den Chat mit ihr persönlicher gestaltet
 
 ## Issue # 47 S
+- Das Logo wurde kaum mehr verändert außer Kleinigkeiten wie Farbtöne oder Platzierungen von gewissen Objekten
+- Das Logo zeigt klar, um wen es sich da handelt, nämlich um einen Bot und um Kreativität
 
 ## Issue # 49 Y
 
 ## Issue # 51 Y
 
 ## Issue # 52 S
+
