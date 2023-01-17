@@ -25,7 +25,8 @@
 - in Rasa Forum nachgelesen, keine Implementationsmöglichekeit mit kombinierten Buttons und Bildern gefunden die bei Rasa Web funktionieren
 - Einigung auf keine Bilderm, dafür unpopuläre Stile entfernt, sodass Bilder überflüssig geworden sind 
 ## Issue # 41 Y
-
+- Bilder gesammelt, die man einfügen könnte
+- Ein Bild implementiert, wenn Paige nach dem Persönlichkeitstyp fragt
 ## Issue # 42 A
 - (eigentlich geplant, aber Zeitmangel: niedrige Priorität)
 - geplant mit Liste aus mehreren möglichen Wörtern
@@ -35,9 +36,10 @@
 - (Dialogverbesserung)
 - mit if-Schleifen und gespeicherten entity-slots: bei versch. slots jeweils personalisierte Antwort
 ## Issue # 44 Y
-
+- style.css mit stylesheet mergen
 ## Issue # 45 Y
-
+- Emojis im Chat eingefügt, um die Stimmung von Paige darzustellen
+- Emojis auch für Buttons z.B. bei der Formenauswahl eingefügt
 ## Issue # 46 S
 - Die Dialoge wurden noch mehr an die Persönlichkeit von Paige angepasst
 - Man merkt ganz klar ihre verrückte, kreative und freundlich/lustige Art
@@ -49,8 +51,9 @@
 - Das Logo zeigt klar, um wen es sich da handelt, nämlich um einen Bot und um Kreativität
 
 ## Issue # 49 Y
-
+- Zuerst einzelne Konzepte für das digitale Zuhause zusammengetragen, daraufhin für eines entschieden
+- Das Bild vom digitalem Zuhause wird in einem Poster dargestellt, in dem auch z.B. die Geschichte des bots steht
 ## Issue # 51 Y
-
+- Script für die Testings auf miro erstellt, Punkte aufgeschrieben zu was man die Test Personen anregen soll, zB Paige zu fragen, wer sie ist/ wie sie heißt
 ## Issue # 52 S
-
+- Ergebnisse des Usability testings auf Miro zusammengetragen, und die Punkte die verbessert werden müssen nach Priorität sortiert
