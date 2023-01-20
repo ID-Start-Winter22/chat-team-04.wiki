@@ -6,6 +6,16 @@
 - Verbessern Dialoge Verständlichkeit/ mehr Fehlervermeidung 
 - Verhalten bei Fehlern User: NLU Fallback implementieren (siehe rasa docs)
 
+# Usability Testing
+<p align="left">
+  <img width="50%" src="https://user-images.githubusercontent.com/116882949/213802618-4ee162ec-18cb-47e1-ac5b-cc40b42301ee.png">
+</p>
+
+<p align="left">
+  <img width="50%" src="https://user-images.githubusercontent.com/116882949/213802918-e84dd3b5-bb67-4d93-b013-6d1a7edd96f6.png">
+</p>
+
+
 # Dokumentation der Issues 
 
 ## Issue # 16 S
