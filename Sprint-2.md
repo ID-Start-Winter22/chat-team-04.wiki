@@ -8,12 +8,14 @@
 
 # Usability Testing
 <p align="left">
-  <img width="50%" src="https://user-images.githubusercontent.com/116882949/213802618-4ee162ec-18cb-47e1-ac5b-cc40b42301ee.png">
+  <img width="100%" src="https://user-images.githubusercontent.com/116882949/213802618-4ee162ec-18cb-47e1-ac5b-cc40b42301ee.png">
 </p>
 
 <p align="left">
-  <img width="50%" src="https://user-images.githubusercontent.com/116882949/213802918-e84dd3b5-bb67-4d93-b013-6d1a7edd96f6.png">
+  <img width="100%" src="https://user-images.githubusercontent.com/116882949/213803356-53a08828-230d-49b1-b38c-89de1115b738.png">
 </p>
+
+
 
 
 # Dokumentation der Issues 
