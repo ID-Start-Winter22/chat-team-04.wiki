@@ -4,6 +4,9 @@ Herzlich wilkommen in unserem Wiki! <br>
 
 ➜ [Link zur PDF Design Sprint 1](https://github.com/ID-Start-Winter22/chat-team-04/files/10263040/PDF.Design.team-04.Sprint.1.pdf) <br>
 
+➜ [Link zur PDF Design Sprint 2](https://github.com/ID-Start-Winter22/chat-team-04/files/10470793/Ende_PDF.Design.team-04.Sprint.2.pdf) <br>
+
+
 **Das ist Team 04** <br> <br>
 <p align="center">
   <img width="50%" src="https://user-images.githubusercontent.com/116882949/212551916-dd9fc415-5e13-4955-b988-8c0863000070.png">
