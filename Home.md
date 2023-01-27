@@ -6,6 +6,11 @@ Herzlich wilkommen in unserem Wiki! <br>
 
 ➜ [Link zur PDF Design Sprint 2](https://github.com/ID-Start-Winter22/chat-team-04/files/10470793/Ende_PDF.Design.team-04.Sprint.2.pdf) <br>
 
+➜ [Link zur PDF Abschlusspräsentation](https://github.com/ID-Start-Winter22/chat-team-04/files/10520671/Projektprasentation.Abschluss.pdf) <br>
+
+
+
+
 
 # Das ist Team 04 <br>
 <p align="center">
